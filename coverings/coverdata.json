@@ -52357,9 +52357,10 @@
 	]
 },
 "C(56,13,4)": {
-	"size": 936,
+	"size": 832,
 	"low_bd": 595,
 	"imps": [
+	["832","Automated search, verified 367290/367290 4-subsets","SLIME","2026-12-22 17:17:00"],
 	["936","","Marco Meoli","2022-07-08 10:54:01"],
 	["938","","Marco Meoli","2022-06-30 11:28:09"],
 	["939","","Terenzio Lazzarotto","2020-12-11 21:02:50"],
@@ -52381,9 +52382,10 @@
 	]
 },
 "C(57,13,4)": {
-	"size": 1015,
+	"size": 999,
 	"low_bd": 615,
 	"imps": [
+	["999","Automated search, verified 395010/395010 4-subsets","SLIME","2026-12-22 17:17:00"],
 	["1015","","Alessandro Jurcovich","2022-08-02 07:40:34"],
 	["1016","","Terenzio Lazzarotto","2021-11-21 22:38:57"],
 	["1031","Private tools","Jan de Heer and Steve Muir","2014-06-13 07:48:49"],
