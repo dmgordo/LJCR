@@ -116743,9 +116743,10 @@
 	]
 },
 "C(36,10,7)": {
-	"size": 151984,
+	"size": 139049,
 	"low_bd": 74916,
 	"imps": [
+	["139049","SLIME verified cover, file wave-75/designs/C_36_10_7_139049.txt in github.com/viftode4/slime-covering-designs (sha256 080b402dc9b2c6ae5d32a02a01145b362cab2ac538bbc090c6dbba56d59e3623)","SLIME","2026-12-24 11:28:47"],
 	["151984","Local search","Dietmar Pree","2020-10-13 09:40:36"],
 	["152083","Wheeling Systems Checker 4","Evandro De Simone","2020-09-30 21:38:25"],
 	["152912","","Enzo Franzese","2017-03-07 12:30:43"],
@@ -130677,9 +130678,10 @@
 	]
 },
 "C(35,16,8)": {
-	"size": 9157,
+	"size": 8320,
 	"low_bd": 2481,
 	"imps": [
+	["8320","SLIME verified cover, file wave-75/designs/C_35_16_8_8320.txt in github.com/viftode4/slime-covering-designs (sha256 75608c030672a6d08d8bc1b15c0c0d8cd3bd462b8966b6315a55b49c50f2414e)","SLIME","2026-12-24 11:28:47"],
 	["9157","Private tools","Jan de Heer and Steve Muir","2020-06-01 18:25:48"],
 	["9158","","Enzo Franzese","2017-11-22 09:16:25"],
 	["9160","Dynamic programming construction","LJCR","2015-06-16 14:25:08"],
